@@ -1,24 +1,31 @@
-DAYFLOW PWA — FIRST MOBILE VERSION
+DAYFLOW ANDROID WIDGET STARTER
 
-Included:
-- Task matrix (DO / DESIGN / DELEGATE / DELETE)
-- Local task completion and deletion
-- Manually added events
-- Birthday / anniversary list
-- Installable PWA shell and offline caching
+This is an initial Android widget shell for the DayFlow project.
+It provides compact and large home-screen widgets and opens the existing
+DayFlow website.
 
-IMPORTANT CURRENT LIMITATIONS:
-- Data is stored in this browser on this device only.
-- Google Calendar is NOT connected yet.
-- There is no cross-device cloud sync yet.
-- This is a PWA, not a native Android home-screen widget.
-- Do not treat local reminders as guaranteed alarm notifications.
+IMPORTANT LIMITATION:
+This first build does not yet display live tasks or Google Calendar events.
+The PWA's browser storage is separate from Android app storage. The next
+development step is to add a secure shared data layer and calendar integration.
 
-TO INSTALL ON SAMSUNG:
-1. Host these files on an HTTPS website (GitHub Pages is one free option).
-2. Open the HTTPS website in Chrome on your Samsung phone.
-3. Chrome menu (⋮) > Add to Home screen / Install app.
-4. Confirm Install.
-5. Open DayFlow from the home screen.
+BUILD FROM GITHUB:
+1. Upload the contents of this ZIP into the ROOT of the Dayflow repository.
+2. Keep the existing website files. Do not delete index.html, app.js,
+   manifest.webmanifest, sw.js, or icon.svg.
+3. Commit the new files to the main branch.
+4. In GitHub, open Actions.
+5. Select "Build DayFlow Android APK".
+6. Tap "Run workflow" if it has not started automatically.
+7. When successful, open the workflow run and download the
+   DayFlow-debug-APK artifact.
+8. Extract the artifact ZIP on your Samsung phone and install app-debug.apk.
 
-To update after changing files, redeploy the files and reload the app.
+ADD WIDGETS:
+1. Long-press an empty area on the Samsung home screen.
+2. Tap Widgets.
+3. Find DayFlow.
+4. Add Compact DayFlow or Large DayFlow.
+5. Resize the widget if desired.
+
+The APK is a debug build for personal testing, not a Play Store release.
